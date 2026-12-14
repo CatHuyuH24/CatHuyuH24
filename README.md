@@ -6,10 +6,6 @@
 
 ###
 
-<h2 align="left">Fresher Dev</h2>
-
-###
-
 <p align="left">✨ Creating bugs since 2022<br>📚 HCMUS Bachelor of Science<br>🎯 Goals: Continuous growth and ability to utilize cutting-edge technology to solve problems<br>🎲 Fun fact: IELTS 8.0</p>
 
 ###
